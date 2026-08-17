@@ -1,4 +1,6 @@
 # Shipping Cost Calculator
+# Here is another update by  cbfus1
+
  # Here is a new update by cbfus1
 ## Input package weight and shipping rate
 weight = float(input("Enter the package weight in kilograms: "))
